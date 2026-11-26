@@ -54,13 +54,13 @@ export default function AboutPage() {
             </div>
             <div className="space-y-4 text-[15px] sm:text-[16.5px] text-apple-secondary leading-relaxed">
               <p>
-                I am a <strong>Software Development Engineer in Test (SDET)</strong> based in Dhaka, Bangladesh, with more than 2.5 years of industry experience across manual and automated testing.
+                I am a <strong>Software Development Engineer in Test (SDET)</strong> based in Dhaka, Bangladesh, with more than 2.5 years of industry experience across test automation, quality engineering, and Agentic AI.
               </p>
               <p>
                 My engineering approach is rooted in the conviction that testing is not a superficial sign-off phase at the end of development, but a continuous engineering discipline that informs software design, ensures system resilience, and protects user trust.
               </p>
               <p>
-                I specialize in building modular end-to-end automation test suites using <strong>Playwright</strong> and <strong>Cypress</strong>, conducting systematic API verification with Postman, and integrating modern AI tooling to discover elusive edge cases and accelerate requirement validation.
+                I specialize in building scalable end-to-end automation test suites using <strong>Playwright</strong> and <strong>Cypress</strong>, driving Agentic AI test orchestration with Antigravity and Jira MCP servers, and implementing automated Requirements Traceability Matrices (RTM).
               </p>
             </div>
           </div>
@@ -150,23 +150,57 @@ export default function AboutPage() {
                   {exp.summary}
                 </p>
 
-                {/* Milestones / Responsibilities */}
-                <div className="space-y-2.5">
-                  <div className="text-xs font-semibold text-apple-text uppercase tracking-wider">
-                    Key Engineering Contributions
+                {/* Role Progression & Responsibilities */}
+                {exp.roles && exp.roles.length > 0 ? (
+                  <div className="space-y-6 pt-2">
+                    <div className="text-xs font-semibold text-apple-text uppercase tracking-wider">
+                      Role Progression &amp; Key Responsibilities
+                    </div>
+                    <div className="space-y-6 border-l-2 border-apple-blue/25 pl-4 sm:pl-6 ml-2">
+                      {exp.roles.map((r, rIdx) => (
+                        <div key={rIdx} className="space-y-2 relative">
+                          <span className="absolute -left-[23px] sm:-left-[31px] top-1.5 w-3 h-3 rounded-full bg-apple-blue ring-4 ring-white dark:ring-[#1C1C1E]" />
+                          <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                            <h4 className="text-base sm:text-[17px] font-semibold text-apple-text">
+                              {r.title}
+                            </h4>
+                            <span className="text-xs font-mono text-apple-secondary font-medium">
+                              {r.period}
+                            </span>
+                          </div>
+                          <ul className="space-y-2 pt-1">
+                            {r.highlights.map((h, hIdx) => (
+                              <li
+                                key={hIdx}
+                                className="flex items-start gap-2.5 text-[13px] sm:text-sm text-apple-secondary leading-relaxed"
+                              >
+                                <span className="text-apple-blue font-bold text-base leading-none mt-0.5">•</span>
+                                <span>{h}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
                   </div>
-                  <div className="grid grid-cols-1 gap-2.5">
-                    {exp.highlights.map((item, idx) => (
-                      <div
-                        key={idx}
-                        className="flex items-start gap-2.5 text-[13px] sm:text-sm text-apple-secondary leading-relaxed"
-                      >
-                        <CheckCircle2 className="w-4 h-4 text-apple-blue flex-shrink-0 mt-0.5" />
-                        <span>{item}</span>
-                      </div>
-                    ))}
+                ) : (
+                  <div className="space-y-2.5">
+                    <div className="text-xs font-semibold text-apple-text uppercase tracking-wider">
+                      Key Engineering Contributions
+                    </div>
+                    <div className="grid grid-cols-1 gap-2.5">
+                      {exp.highlights.map((item, idx) => (
+                        <div
+                          key={idx}
+                          className="flex items-start gap-2.5 text-[13px] sm:text-sm text-apple-secondary leading-relaxed"
+                        >
+                          <CheckCircle2 className="w-4 h-4 text-apple-blue flex-shrink-0 mt-0.5" />
+                          <span>{item}</span>
+                        </div>
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
 
                 {/* Projects at company */}
                 <div className="pt-4 border-t border-apple-borderSubtle space-y-4">

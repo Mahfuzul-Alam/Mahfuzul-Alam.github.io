@@ -114,6 +114,10 @@ export default function RootLayout({
                   "knowsAbout": [
                     "Software Development Engineer in Test (SDET)",
                     "Test Automation Engineering",
+                    "Agentic AI Test Automation",
+                    "Antigravity",
+                    "Jira MCP Server",
+                    "Requirements Traceability Matrix (RTM)",
                     "Playwright",
                     "Cypress",
                     "Selenium WebDriver",

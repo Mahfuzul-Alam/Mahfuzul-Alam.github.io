@@ -23,11 +23,11 @@ export const personalData: PersonalData = {
   name: "Mahfuzul Alam",
   initials: "MA",
   title: "Software Development Engineer in Test (SDET)",
-  headline: "Building reliable software through intelligent testing and automation.",
+  headline: "Building scalable test automation through Playwright, Cypress, and Agentic AI.",
   shortBio:
-    "Exploring the intersection of software quality, automation engineering, and applied AI.",
+    "Results-driven SDET with 2.5+ years of experience building scalable test automation in Playwright and Cypress, specializing in Agentic AI test orchestration.",
   aboutBio:
-    "I'm a Software Development Engineer in Test focused on building reliable software through engineering-driven testing, test automation, and practical applications of emerging technologies. My work and interests span automation engineering, software quality, application testing, and AI-assisted software engineering.",
+    "I'm a Software Development Engineer in Test focused on building scalable, reliable software through engineering-driven test automation and Agentic AI. My work spans Playwright and Cypress test suites, Jira MCP server orchestration, RTM traceability, and practical LLM applications in software quality engineering.",
   email: "mahfuzshanto12@gmail.com",
   phone: "+8801939594524",
   location: "Dhaka, Bangladesh",
@@ -53,8 +53,8 @@ export const personalData: PersonalData = {
     },
     {
       label: "Applied Innovation",
-      value: "AI-Augmented QA",
-      description: "Leveraging LLMs for test design, edge-case discovery, and requirement analysis.",
+      value: "Agentic AI in QA",
+      description: "Autonomous test orchestration with Antigravity, Jira MCP servers, and LLMs.",
     },
   ],
 };

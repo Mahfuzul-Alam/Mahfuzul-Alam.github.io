@@ -1,15 +1,16 @@
 # Mahfuzul Alam — Software Development Engineer in Test (SDET)
 
-> Software Development Engineer in Test (SDET) specializing in test automation (Playwright, Cypress, Selenium), CI/CD test reliability, and applied artificial intelligence in software testing.
+> Software Development Engineer in Test (SDET) specializing in scalable test automation (Playwright, Cypress), Agentic AI test orchestration, and end-to-end quality engineering.
 
-Mahfuzul Alam is an SDET with 2.5+ years of verified software quality assurance and automation engineering experience based in Dhaka, Bangladesh. He engineers resilient automated test suites, implements empirical test flakiness heuristics, and utilizes Large Language Models (LLMs) as cognitive thinking partners for test design, edge case derivation, and Jira documentation.
+Mahfuzul Alam is an SDET with 2.5+ years of verified software quality assurance and automation engineering experience based in Dhaka, Bangladesh. He drives Agentic AI test automation with Antigravity, implements automated Jira test case generation via MCP servers and Requirements Traceability Matrices (RTM), engineers scalable Playwright regression suites, and builds empirical test flakiness analytics.
 
 ## Core Technical Competencies
 - Test Automation: Playwright, Cypress, Selenium WebDriver, TestNG, JUnit, Maven, JMeter
+- Agentic AI & Automation: Antigravity, Jira MCP Server, RTM (Requirements Traceability Matrix), LLM Prompting, n8n
 - Testing Specializations: End-to-End (E2E) Testing, Regression Testing, Smoke & Sanity Testing, Exploratory Testing, Page Object Model (POM)
 - Programming Languages: JavaScript (ES6+), TypeScript, Python, Java, SQL, HTML5, CSS3
 - API Verification: Postman, RESTful APIs, JSON Validation, SQL databases
-- Applied AI in QA: LLM-assisted test scenario generation, edge case derivation, prompt engineering for testing, Jira defect documentation, heuristic flakiness detection
+- CI/CD & DevOps: Git, GitHub Actions, Jira Software
 
 ## Technical Articles & Case Studies
 - [Beyond Test Cases: How I Use AI as an SDET in My Everyday Work](https://mahfuzul-alam.github.io/writing/ai-assisted-software-testing-sdet-workflow/): Practical insights on using ChatGPT as a technical thinking partner to break down complex requirements, investigate unexpected system behaviors, and communicate technical blockers.

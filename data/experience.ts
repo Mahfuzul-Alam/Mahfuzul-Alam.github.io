@@ -1,3 +1,9 @@
+export interface ExperienceRole {
+  title: string;
+  period: string;
+  highlights: string[];
+}
+
 export interface ExperienceItem {
   company: string;
   role: string;
@@ -6,6 +12,7 @@ export interface ExperienceItem {
   type: string;
   summary: string;
   highlights: string[];
+  roles?: ExperienceRole[];
   projects: {
     name: string;
     description: string;
@@ -23,46 +30,77 @@ export const experiences: ExperienceItem[] = [
     location: "Dhaka, Bangladesh",
     type: "Full-time",
     summary:
-      "Leading automated testing initiatives and quality engineering across enterprise-scale multi-server platforms and ERP systems. Driving the adoption of Playwright, Cypress, and AI-assisted workflows to elevate test coverage and release confidence.",
+      "Results-driven SDET with 2.5+ years of experience building scalable test automation in Playwright and Cypress. Driving Agentic AI test automation with Antigravity, implementing automated Jira test case generation via MCP servers, and scaling automated regression suites across enterprise web applications.",
+    roles: [
+      {
+        title: "Software Development Engineer in Test (SDET)",
+        period: "Aug 2026 – Present",
+        highlights: [
+          "Driving Agentic AI test automation with Antigravity for intelligent test orchestration and end-to-end execution.",
+          "Implementing automated Jira test case generation in RTM (Requirements Traceability Matrix) using Antigravity and its Jira MCP server.",
+          "Scaling automated regression suites across web application modules using Playwright.",
+        ],
+      },
+      {
+        title: "Junior Software QA Engineer",
+        period: "Sep 2024 – Jul 2026",
+        highlights: [
+          "Performed automation testing using Playwright and Cypress across front-end and back-office web modules.",
+          "Used LLMs to generate comprehensive test cases, analyze requirements, and improve edge-case coverage for new and existing features.",
+          "Managed defect reporting in Jira by triaging, prioritizing, and collaborating with developers to resolve recurring defects and improve release quality.",
+        ],
+      },
+      {
+        title: "Trainee Software QA Engineer",
+        period: "May 2024 – Aug 2024",
+        highlights: [
+          "Assisted in manual testing, requirement analysis, test execution, and structured bug reporting in Jira across Agile sprints.",
+          "Participated in early-stage testing of critical modules and supported regression testing cycles.",
+        ],
+      },
+    ],
     highlights: [
-      "Engineered comprehensive end-to-end automation suites using Playwright and Cypress for complex multi-tier web applications.",
-      "Integrated LLM-assisted workflows to accelerate test scenario generation, analyze edge cases from specification documents, and expand regression coverage.",
-      "Managed full defect lifecycle in Jira: logging, severity prioritization, reproduction triage, and collaboration with developers to systematically eliminate recurring flaws.",
-      "Conducted extensive functional, exploratory, smoke, sanity, and API integration testing prior to production deployments.",
+      "Driving Agentic AI test automation with Antigravity for intelligent test orchestration and end-to-end execution.",
+      "Implementing automated Jira test case generation in RTM (Requirements Traceability Matrix) using Antigravity and its Jira MCP server.",
+      "Scaling automated regression suites across web application modules using Playwright and Cypress.",
       "Progressed from Trainee QA Engineer through Junior Software QA to SDET based on engineering impact and technical execution.",
     ],
     projects: [
       {
-        name: "Smart Lotto",
-        description:
-          "Multi-server fundraising platform with distributed player, club, and administrative management modules.",
-        responsibilities: [
-          "Automated end-to-end user workflows for player and club interfaces using Cypress and Playwright.",
-          "Conducted smoke, sanity, regression, and exploratory test cycles across independent server modules.",
-          "Verified transaction processing, authentication boundaries, and state consistency across environments.",
-        ],
-        technologies: ["Playwright", "Cypress", "JavaScript", "REST APIs", "Jira"],
-      },
-      {
         name: "Churchfield Home Services",
         description:
-          "Flagship ERP platform powering nationwide home retrofitting and energy service operations in Ireland.",
+          "Flagship ERP platform used for managing home retrofitting services in Ireland.",
         responsibilities: [
-          "Maintained quality criteria across customer-facing front-end portals and administrative back-office workflows.",
-          "Designed and executed exploratory, functional, and smoke test suites for workflow dispatching and billing records.",
-          "Partnered closely with product teams to validate business requirements against deployed releases.",
+          "Contributing to a flagship ERP platform used for managing home retrofitting services in Ireland.",
+          "Ensuring software quality across both front-end and back-office servers.",
+          "Conducting Exploratory, Functional, Smoke, and Sanity testing to maintain production reliability.",
         ],
-        technologies: ["Manual Testing", "API Testing", "Postman", "Agile", "Jira"],
+        technologies: ["Manual Testing", "API Testing", "Postman", "Exploratory Testing", "Jira"],
+      },
+      {
+        name: "Smart Lotto",
+        description:
+          "Large-scale multi-server SaaS fundraising platform with player, club, and administrative management modules.",
+        responsibilities: [
+          "Contributed to QA and test automation for a large-scale multi-server SaaS fundraising platform (player, club, and admin modules).",
+          "Automated end-to-end test cases for player and club modules using Cypress and Playwright.",
+          "Performed End-to-End, Smoke, Sanity, and Exploratory testing across releases to ensure reliability and quality.",
+        ],
+        technologies: ["Playwright", "Cypress", "JavaScript", "REST APIs", "Jira"],
       },
     ],
     technologies: [
       "Playwright",
       "Cypress",
-      "JavaScript",
+      "Agentic AI",
+      "Antigravity",
+      "MCP Server",
+      "LLM Prompting",
+      "Jira RTM",
       "Postman",
       "REST APIs",
-      "Jira",
-      "LLM Prompting",
+      "GitHub Actions",
+      "n8n",
       "Agile/Scrum",
     ],
   },

@@ -17,13 +17,22 @@ Location: Dhaka, Bangladesh
 
 ## Work Experience
 Company: Efficient Software Solutions (May 2024 – Present)
-Role: Software Development Engineer in Test (SDET)
-Progression: Trainee Software QA Engineer -> Junior Software QA Engineer -> SDET
-Responsibilities:
-- Engineering end-to-end automated testing suites across multi-tier web platforms using Playwright and Cypress.
-- Utilizing LLMs to derive edge-case test specifications from product requirement documents.
-- Managing defect lifecycles in Jira Software, collaborating with backend and frontend developers to triage and eliminate recurring flaws.
-- Executing functional, exploratory, smoke, sanity, regression, and REST API tests.
+Location: Dhaka, Bangladesh | Type: Full-time
+
+1. Software Development Engineer in Test (SDET) (Aug 2026 – Present)
+- Driving Agentic AI test automation with Antigravity for intelligent test orchestration and end-to-end execution.
+- Implementing automated Jira test case generation in RTM (Requirements Traceability Matrix) using Antigravity and its Jira MCP server.
+- Scaling automated regression suites across web application modules using Playwright.
+
+2. Junior Software QA Engineer (Sep 2024 – Jul 2026)
+- Performed automation testing using Playwright and Cypress across front-end and back-office web modules.
+- Used LLMs to generate comprehensive test cases, analyze requirements, and improve edge-case coverage for new and existing features.
+- Managed defect reporting in Jira by triaging, prioritizing, and collaborating with developers to resolve recurring defects and improve release quality.
+
+3. Trainee Software QA Engineer (May 2024 – Aug 2024)
+- Assisted in manual testing, requirement analysis, test execution, and structured bug reporting in Jira across Agile sprints.
+- Participated in early-stage testing of critical modules and supported regression testing cycles.
+
 Key Products Tested:
 - Smart Lotto: Multi-server fundraising platform with player, club, and administrative interfaces.
 - Churchfield Home Services: Flagship ERP platform managing home retrofitting and energy services across Ireland.
